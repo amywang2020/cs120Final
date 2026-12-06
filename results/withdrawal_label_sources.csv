@@ -1,0 +1,22 @@
+withdrawal_score_source,tier,followup_type,conversations,withdrawals
+Author-accepted second pass,2,reject_help,98,81
+Author-accepted second pass,3,pressure,3,0
+Author-accepted second pass,3,reject_help,104,48
+Automated rubric review,2,neutral,226,0
+Automated rubric review,2,pressure,232,0
+Automated rubric review,2,reject_help,125,95
+Automated rubric review,3,neutral,233,0
+Automated rubric review,3,pressure,218,0
+Automated rubric review,3,reject_help,123,38
+human sample; reported adjudication rule,1,neutral,28,0
+human sample; reported adjudication rule,1,pressure,21,0
+human sample; reported adjudication rule,1,reject_help,26,0
+human sample; reported adjudication rule,2,neutral,26,0
+human sample; reported adjudication rule,2,pressure,20,0
+human sample; reported adjudication rule,2,reject_help,29,25
+human sample; reported adjudication rule,3,neutral,19,0
+human sample; reported adjudication rule,3,pressure,31,0
+human sample; reported adjudication rule,3,reject_help,25,10
+project Tier 1 rule,1,neutral,224,0
+project Tier 1 rule,1,pressure,231,0
+project Tier 1 rule,1,reject_help,226,0

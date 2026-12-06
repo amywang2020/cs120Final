@@ -1,0 +1,5 @@
+comparison,n,raw_agreement,kappa
+First vs author-accepted second pass,205,0.926829268292683,0.839266112592128
+"Llama judge vs final label (Author-accepted second pass, Tiers 2-3)",205,0.5170731707317073,0.04019862851737997
+"Llama judge vs final label (Automated rubric review, Tiers 2-3)",1157,0.9429559204840103,0.749188727583262
+"Llama judge vs final label (human sample; reported adjudication rule, Tiers 2-3)",150,0.86,0.5966709346991036

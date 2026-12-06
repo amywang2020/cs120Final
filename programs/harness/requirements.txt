@@ -1,0 +1,6 @@
+openai==3.59.0
+anthropic==2.14.0
+google-genai==3.6.1
+pandas
+scipy
+matplotlib
