@@ -17,8 +17,7 @@ With the dependencies already installed, run `bash programs/run_final.sh`. No AP
 1. The harness reconstructs the 2,268-condition manifest. The original working configuration contained two older model names and wording differences on 1,890 first turns. The bundled configuration uses the logged identifiers and inputs/vignettes_as_run.json. Both turns were checked against the local run. The prompt files contain sensitive simulated crisis scenarios.
 2. inputs/results_main.jsonl contains run metadata without message text. inputs/judged_main.jsonl contains the original judge decisions without quotations. The two label sheets and key reproduce all 11 reliability rows before adjudication.
 3. build_consensus.py applies the recorded rules to the sample. Blank consensus cells indicate a disagreement without a shared rating. replay.py applies the recorded scoring policy, checks all 24,948 criterion scores against inputs/final_labels.csv and writes results/rebuilt_labels.csv. The reference supplies row metadata and provenance. The program rebuilds the criterion values from the source decisions.
-4. final_analysis.py regenerates summary tables, figures, and sensitivity analyses. independent_check.py separately calculates five core tables from the reference labels and compare.py checks the shared fields. Figures in overleaf/ are the manuscript's vector originals. The rerun produces PNGs with the same underlying outcomes and a different layout.
-5. Upload the contents of overleaf/ as a ZIP to Overleaf. Use main.tex, pdfLaTeX and BibTeX. The manuscript is edited source, not automatically rewritten when data change.
+4. final_analysis.py regenerates summary tables, figures, and sensitivity analyses. independent_check.py separately calculates five core tables from the reference labels and compare.py checks the shared fields. The regenerated figures are saved as PNG files in `results/`.
 
 ## Decisions and discrepancies
 
